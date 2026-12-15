@@ -1,0 +1,6 @@
+{
+  "name": "SolAris Readiness Hub",
+  "description": "Personalized prepper kit planner with solar power, 5G mesh comms, and water & snow purification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
